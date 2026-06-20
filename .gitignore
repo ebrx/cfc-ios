@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Local-only Apple Developer Team ID
+team.env
+
+# C++ / CMake build artifacts (regenerate with ./build.sh)
+build/
+
+# Generated Xcode project (regenerate with `xcodegen generate`)
+*.xcodeproj/
+
+# Large downloadable dependency — see README (OpenCV iOS framework)
+libs/*.framework/
+libs/*.zip
+
+# Xcode user state
+xcuserdata/
+DerivedData/
+*.xcuserstate

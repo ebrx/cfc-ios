@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CFC — Camera File Copy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, "PingFang SC", Segoe UI, Roboto, sans-serif;
+         max-width: 640px; margin: 0 auto; padding: 48px 20px; line-height: 1.7; }
+  h1 { font-size: 1.8rem; margin-bottom: .2em; }
+  .sub { color: #888; margin-top: 0; }
+  .btn { display: block; text-align: center; padding: 14px 18px; margin: 12px 0;
+         border-radius: 12px; background: #2d6cdf; color: #fff; text-decoration: none;
+         font-weight: 600; }
+  .btn.secondary { background: #444; }
+  .muted { color: #888; font-size: .9rem; }
+  ol { padding-left: 1.2em; }
+</style>
+</head>
+<body>
+  <h1>CFC · Camera File Copy</h1>
+  <p class="sub">用一块屏幕和一个摄像头传文件 —— 不联网、不蓝牙、不插线。</p>
+
+  <p>在电脑上打开 <b>cimbar.org</b> 拖入文件，屏幕会显示一段彩色动态条码；
+  用手机对着扫，文件就在本地一帧帧还原出来。</p>
+
+  <!-- 网页接收端：编译并托管 web/ 后，把下面链接改成你的接收页地址 -->
+  <a class="btn" href="#" onclick="alert('部署网页接收端后，把此链接改为 recv.html 地址');return false;">
+    📷 在浏览器里扫码接收（零安装）
+  </a>
+  <a class="btn secondary" href="https://cimbar.org">🖥️ 打开 cimbar.org 生成条码</a>
+
+  <h2>怎么用</h2>
+  <ol>
+    <li>电脑/平板打开 cimbar.org，拖一个文件进去 → 出现动态彩色码。</li>
+    <li>手机点上面「扫码接收」，授权摄像头，对准屏幕上的码。</li>
+    <li>取景框变绿即接收完成，文件保存在本机。</li>
+  </ol>
+
+  <p class="muted">全程数据只经过摄像头镜头传输，不上传任何服务器。</p>
+  <p class="muted"><a href="privacy-policy.html">隐私政策 / Privacy Policy</a></p>
+</body>
+</html>
